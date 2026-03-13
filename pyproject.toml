@@ -1,0 +1,14 @@
+[project]
+name = "fastapi-auth-template"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.14"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "alembic>=1.18.4",
+    "fastapi-sso>=0.21.0",
+    "fastapi[standard]>=0.135.1",
+    "itsdangerous>=2.2.0",
+    "pwdlib[argon2]>=0.3.0",
+    "sqlalchemy>=2.0.48",
+]
