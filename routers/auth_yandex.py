@@ -3,14 +3,11 @@ from typing import Annotated
 
 from fastapi import APIRouter, Depends
 from fastapi_sso.sso.yandex import YandexSSO
-from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy.orm import selectinload
 from starlette.requests import Request
 
 from config import settings
 from database import get_db
-from models import OAuthAccount, User
 from schemas import Token
 from services.auth import create_access_token, get_or_create_user_from_sso, create_activation_token
 
